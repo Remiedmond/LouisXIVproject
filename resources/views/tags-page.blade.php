@@ -4,16 +4,17 @@
     <meta charset="utf-8">
     <title>Gestion des Tags - LouisXIV</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+     <link rel="stylesheet" href="/css/app.css">
     @livewireStyles
 </head>
-<body class="has-background-light" style="min-height: 100vh;">
+<body class="royal-bg">
 
     <x-navbar />
 
     <section class="section">
         <div class="container">
             <h1 class="title">Dictionnaire des Étiquettes</h1>
-            <p class="subtitle">Gérez ici les catégories (Rangs, Familles, Titres...)</p>
+            <p style="color: white" class="subtitle">Gérez ici les catégories (Rangs, Familles, Titres...)</p>
 
             <div class="columns is-centered">
                 <div class="column is-8">
@@ -22,6 +23,7 @@
             </div>
         </div>
     </section>
+    <x-footer />
 
     @livewireScripts
 </body>

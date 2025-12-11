@@ -1,7 +1,7 @@
 <div class="container">
 
     @if(auth()->user()->role === 'admin')
-        <div class="box has-background-warning-light mb-6">
+        <div class="box">
             <h2 class="title is-4">Rédiger un nouveau décret</h2>
 
             @if (session()->has('message'))
@@ -12,19 +12,19 @@
 
             <form wire:submit.prevent="create">
                 <div class="field">
-                    <label class="label">Titre du décret</label>
+                    <label class="label">Titre du décret *</label>
                     <div class="control">
                         <input class="input" type="text" wire:model="title" placeholder="Retournez travaillez...">
                     </div>
-                    @error('title') <span class="has-text-danger">{{ $message }}</span> @enderror
+                    @error('title') <span class="has-text-white">{{ $message }}</span> @enderror
                 </div>
 
                 <div class="field">
-                    <label class="label">Contenu</label>
+                    <label class="label">Contenu *</label>
                     <div class="control">
                         <textarea class="textarea" wire:model="body" placeholder="Détails du décret..."></textarea>
                     </div>
-                    @error('body') <span class="has-text-danger">{{ $message }}</span> @enderror
+                    @error('body') <span class="has-text-white">{{ $message }}</span> @enderror
                 </div>
 
                 <button class="button is-warning is-dark">Proclamer</button>
@@ -53,11 +53,9 @@
             </div>
 
             @if(auth()->user()->role === 'admin')
-                <footer class="card-footer">
-                    <a href="#" wire:click.prevent="delete({{ $decree->id }})" class="card-footer-item has-text-danger">
+                    <a href="#" wire:click.prevent="delete({{ $decree->id }})" class=" has-text-danger">
                         Supprimer le décret
                     </a>
-                </footer>
             @endif
         </div>
     @endforeach

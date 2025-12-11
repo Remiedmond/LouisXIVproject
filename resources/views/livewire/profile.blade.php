@@ -1,7 +1,8 @@
+
 <div class="columns is-centered">
     <div class="column is-8">
 
-        <div class="box">
+        <div class="box" style="margin:3rem;">
             <h2 class="title is-4">Mes Informations</h2>
 
             @if (session()->has('message'))
@@ -28,6 +29,9 @@
                                 <input class="input" type="email" wire:model="email">
                             </div>
                             @error('email') <span class="has-text-danger is-size-7">{{ $message }}</span> @enderror
+                        </div>
+                        <div style="display: flex; justify-content:center; align-items:center; align-content: center; margin-top: 2rem;">
+                            <img src="/img/Couronne.png" style="width:40%;" >
                         </div>
                     </div>
 
@@ -70,3 +74,4 @@
 
     </div>
 </div>
+

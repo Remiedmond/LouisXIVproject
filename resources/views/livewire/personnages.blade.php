@@ -105,7 +105,7 @@
 
                 <div class="level">
                     <div class="level-left">
-                        <h1 class="title">Galerie Royale</h1>
+                        <h1 style="color :beige; font-size: 2rem; font-weight: 600; line-height: 1.125;">Galerie Royale</h1>
                     </div>
                     <div class="level-right">
                         <div class="select">

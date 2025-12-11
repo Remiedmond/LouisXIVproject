@@ -1,9 +1,41 @@
-<nav class="navbar is-white has-shadow" role="navigation" aria-label="main navigation">
+<nav class="navbar" role="navigation" aria-label="main navigation">
+
+  <style>
+        @import url('https://fonts.cdnfonts.com/css/lt-perfume');
+        .navbar{
+            background: #da3c20;
+            padding: 2rem;
+            background-image: url("https://www.transparenttextures.com/patterns/black-scales.png");
+        }
+        .font-lt-perfume {
+            font-family: 'LT Perfume', sans-serif;
+            color: #fff;
+        }
+        .font-lt-perfume:hover{
+            font-family: 'LT Perfume', sans-serif;
+            color: #e0cccc;
+        }
+        .font-lt-perfume a{
+            text-decoration: none;
+        }
+        .couronne{
+            max-width: 70px;
+        }
+        @media screen and (max-width: 1023px) {
+            .navbar-menu {
+                background-color: #da3c20;
+                box-shadow: 0 8px 16px rgba(10, 10, 10, .1);
+                padding: .5rem 0;
+            }
+        }
+            </style>
+
     <div class="container">
-        <div class="navbar-brand">
-            <a class="navbar-item has-text-weight-bold is-size-4" href="/">
-                LouisXIV
+        <div style="gap: 4rem;">
+            <a class="font-lt-perfume has-text-weight-bold is-size-2" href="/">
+                Le Royaume des Courtisans
             </a>
+            <img class="couronne" src="/img/Couronne.png" alt="Couronne">
         </div>
 
         <div id="navbarBasicExample" class="navbar-menu is-active">
@@ -19,9 +51,10 @@
                                 <a href="{{ route('tags') }}" class="button is-primary is-light">
                                      Étiquettes
                                 </a>
+                                <a href="{{ route('personnages') }}" class="button is-info is-light">Les personnages </a>
                             @endif
 
-                            <a href="{{ route('personnages') }}" class="button is-info is-light">Les personnages </a>
+
                             <a href="{{ route('decrees') }}" class="button is-info is-light">Les décrets du Roi </a>
                             <a href="{{ route('arbre') }}" class="button is-info is-light">Arbre </a>
 
@@ -45,3 +78,5 @@
         </div>
     </div>
 </nav>
+
+

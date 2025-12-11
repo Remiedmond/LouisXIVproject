@@ -142,31 +142,6 @@
                     </div>
                 </div>
 
-                <div class="card">
-                    <header class="card-header">
-                        <p class="card-header-title"> Fratrie ({{ $personnage->fratrie->count() }})</p>
-                    </header>
-                    <div class="card-content">
-                        @forelse($personnage->fratrie as $frere)
-                            <a href="{{ route('infos', $frere->id) }}" class="media mb-2">
-                                <div class="media-left">
-                                    <figure class="image is-32x32">
-                                        @if($frere->image_path)
-                                            <img class="is-rounded" src="{{ asset('storage/'.$frere->image_path) }}" style="object-fit:cover">
-                                        @else
-                                            <div class="has-background-grey-lighter is-rounded" style="width:32px;height:32px"></div>
-                                        @endif
-                                    </figure>
-                                </div>
-                                <div class="media-content">
-                                    <p class="is-size-7 has-text-weight-bold">{{ $frere->nom }}</p>
-                                </div>
-                            </a>
-                        @empty
-                            <p class="is-size-7 has-text-grey">Fils/Fille unique (ou données manquantes).</p>
-                        @endforelse
-                    </div>
-                </div>
                 <div class="box mt-5">
                     <h3 class="title is-4"> Discussions</h3>
 

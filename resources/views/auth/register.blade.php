@@ -18,7 +18,9 @@
                 <p class="subtitle has-text-centered is-6">Créez votre compte pour accéder au Royaume.</p>
 
                 <form action="{{ route('register.post') }}" method="POST" class="box">
-                    @csrf <div class="field">
+                    @csrf
+
+                    <div class="field">
                         <label class="label">Nom complet</label>
                         <div class="control has-icons-left">
                             <input
@@ -60,8 +62,10 @@
 
                     <div class="field">
                         <label class="label">Mot de passe</label>
-                        <div class="control has-icons-left">
+
+                        <div class="control has-icons-left has-icons-right">
                             <input
+                                id="passwordRegister"
                                 class="input @error('password') is-danger @enderror"
                                 type="password"
                                 name="password"
@@ -71,7 +75,12 @@
                             <span class="icon is-small is-left">
                                 <i class="fas fa-lock"></i>
                             </span>
+
+                            <span class="icon is-small is-right" style="pointer-events: initial; cursor: pointer;" onclick="toggleRegisterPassword()">
+                                <i class="fas fa-eye" id="toggleIconRegister"></i>
+                            </span>
                         </div>
+
                         @error('password')
                             <p class="help is-danger">{{ $message }}</p>
                         @enderror
@@ -97,6 +106,23 @@
         </div>
     </div>
 </section>
+
+<script>
+    function toggleRegisterPassword() {
+        var input = document.getElementById("passwordRegister");
+        var icon = document.getElementById("toggleIconRegister");
+
+        if (input.type === "password") {
+            input.type = "text";
+            icon.classList.remove("fa-eye");
+            icon.classList.add("fa-eye-slash");
+        } else {
+            input.type = "password";
+            icon.classList.remove("fa-eye-slash");
+            icon.classList.add("fa-eye");
+        }
+    }
+</script>
 
 </body>
 </html>

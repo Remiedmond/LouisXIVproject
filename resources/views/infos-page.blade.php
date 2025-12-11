@@ -10,7 +10,7 @@
     <x-navbar />
 
     @livewire('infos-personnage', ['id' => $id])
-
+<x-footer />
     @livewireScripts
 </body>
 </html>
